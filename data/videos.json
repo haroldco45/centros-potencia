@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-03T00:55:23.510Z",
+ "updated": "2026-12-04T01:50:50.112Z",
  "items": [
+  {
+   "id": "9fbP2m4bID0",
+   "title": "Así será el Centro potencIA que será construido en Cartago",
+   "channel": "Noticias NVC",
+   "when": "hace 2 a",
+   "found": "2026-12-04T01:50:50.112Z"
+  },
   {
    "id": "oQ0qNYlLt5g",
    "title": "Nuevas antenas y Centros PotencIA, impulsan conectividad y productividad de Norte de Santander",
@@ -160,13 +167,6 @@
    "title": "Con MinTIC: Soledad Centro de Potencia en Internet",
    "channel": "Alcaldia de Soledad",
    "when": "hace 1 a",
-   "found": "2026-11-01T10:49:53.854Z"
-  },
-  {
-   "id": "m46KEDiIn4k",
-   "title": "#CNCNoticiasPasto| En Pasto se construirá \"Centro de PotencIA\"",
-   "channel": "CNC NOTICIAS PASTO",
-   "when": "hace 2 a",
    "found": "2026-11-01T10:49:53.854Z"
   }
  ]
