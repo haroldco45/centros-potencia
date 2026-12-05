@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-04T21:52:28.483Z",
+ "updated": "2026-12-05T03:26:28.206Z",
  "items": [
+  {
+   "id": "m46KEDiIn4k",
+   "title": "#CNCNoticiasPasto| En Pasto se construirá \"Centro de PotencIA\"",
+   "channel": "CNC NOTICIAS PASTO",
+   "when": "hace 2 a",
+   "found": "2026-12-05T03:26:28.206Z"
+  },
   {
    "id": "9fbP2m4bID0",
    "title": "Así será el Centro potencIA que será construido en Cartago",
@@ -160,13 +167,6 @@
    "title": "3 Centros PotencIA Digital, $64000 millones en conectividad y 2157 computadores, da MinTIC a Caldas",
    "channel": "Ministerio TIC Colombia",
    "when": "hace 2 a",
-   "found": "2026-11-01T10:49:53.854Z"
-  },
-  {
-   "id": "m_jgWtaKku4",
-   "title": "Con MinTIC: Soledad Centro de Potencia en Internet",
-   "channel": "Alcaldia de Soledad",
-   "when": "hace 1 a",
    "found": "2026-11-01T10:49:53.854Z"
   }
  ]
